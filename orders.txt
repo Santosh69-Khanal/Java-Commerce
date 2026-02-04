@@ -1,0 +1,2 @@
+Clothing,T-Shirt,1500.0,M
+Electronics,Smartphone,45000.0,1,1
